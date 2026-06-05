@@ -1,0 +1,2 @@
+Selected track from dropdown is: Gulfstream Park
+Current URL after clicking article title: https://sbtest.drf.com/news/at-long-last-9-year-old-makes-racing-debut

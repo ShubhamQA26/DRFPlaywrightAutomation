@@ -1,0 +1,916 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e5]:
+    - generic:
+      - generic: Loading advertisement
+  - banner [ref=e8]:
+    - generic [ref=e10]:
+      - link "Go to homepage" [ref=e11] [cursor=pointer]:
+        - /url: /
+        - img "Daily Racing Form" [ref=e12]
+      - list [ref=e13]:
+        - listitem [ref=e14]:
+          - link "News & Info" [ref=e15] [cursor=pointer]:
+            - /url: https://dev.drf.com/news/all-news
+            - img [ref=e17]
+            - generic [ref=e19]: News & Info
+        - listitem [ref=e20]:
+          - link "Shop Now" [ref=e21] [cursor=pointer]:
+            - /url: https://shopdev.drf.com
+            - img [ref=e23]
+            - generic [ref=e28]: Shop Now
+        - listitem [ref=e29]:
+          - generic "login" [ref=e30] [cursor=pointer]: Login/Sign Up
+    - navigation "Main navigation" [ref=e31]:
+      - list [ref=e34]:
+        - link "Handicapping & PPs" [ref=e35] [cursor=pointer]:
+          - /url: https://dev.drf.com/classic-pp
+        - link "News & Info" [ref=e36] [cursor=pointer]:
+          - /url: https://dev.drf.com/news/all-news
+        - link "Breeder's Cup" [ref=e37] [cursor=pointer]:
+          - /url: https://dev.drf.com/breeders-cup
+        - link "Bet on Sports" [ref=e38] [cursor=pointer]:
+          - /url: https://wcmsdev.drf.com/sports-betting/
+        - link "Kentucky Derby" [ref=e39] [cursor=pointer]:
+          - /url: https://dev.drf.com/derby-watch
+        - link "Hong Kong" [ref=e40] [cursor=pointer]:
+          - /url: https://dev.drf.com/horse-racing-tracks/hong-kong-racing
+        - link "Entries" [ref=e41] [cursor=pointer]:
+          - /url: https://dev.drf.com/race-entries
+        - link "Results" [ref=e42] [cursor=pointer]:
+          - /url: https://dev.drf.com/race-results
+        - link "Harness" [ref=e43] [cursor=pointer]:
+          - /url: https://dev.drf.com/see-harness
+        - link "New to the Derby?" [ref=e44] [cursor=pointer]:
+          - /url: https://newbiedev.drf.com
+        - listitem [ref=e45]:
+          - button "Open menu" [ref=e46] [cursor=pointer]:
+            - img [ref=e47]
+  - main [ref=e49]:
+    - generic [ref=e53]:
+      - generic [ref=e56]:
+        - img "Background" [ref=e58]
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - paragraph [ref=e62]: Breeders’ Cup 5th Feb
+            - paragraph [ref=e63]: Thursday, February 5
+          - heading "2026 Nov Breeders Cup Challenge Series" [level=3] [ref=e64]
+          - paragraph [ref=e66]: Apple Blossom Handicap Added to 2026 Breeders' Cup Challenge Series. Longines Breeders' Cup Distaff Berth on the Line in Historic Test for Fillies and Mares at Oaklawn Park.
+          - generic [ref=e67]:
+            - link "Breeder’s Hub" [ref=e68] [cursor=pointer]:
+              - /url: https://www.drf.com/breeders-cup
+            - link "Breeder’s Cup Shop" [ref=e69] [cursor=pointer]:
+              - /url: https://shop.drf.com/breeders-cup
+            - link "Entries" [ref=e70] [cursor=pointer]:
+              - /url: https://www.drf.com/race-entries
+      - generic [ref=e72]:
+        - heading "Track News Section" [level=2] [ref=e73]
+        - generic [ref=e74]:
+          - generic [ref=e76]:
+            - img "Brown applauds DeVaux for Derby win while thinking of Paladin Updated off" [ref=e78]
+            - generic [ref=e79]:
+              - link "Mountaineer" [ref=e81] [cursor=pointer]:
+                - /url: /horse-racing-tracks/mountaineer
+              - link "Brown applauds DeVaux for Derby win while thinking of Paladin Updated off" [ref=e82] [cursor=pointer]:
+                - /url: /news/brown-applauds-devaux-for-derby-win-while-thinking-of-paladin
+              - generic [ref=e83]: Trainer Chad Brown said Golden Tempo’s victory in the Kentucky Derby was well-deserved by his former assistant Cherie DeVaux, who became the first female trainer to win the Kentucky Derby. DeVaux went out on her own in 2018 after working as Brown’s N...
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - link "Auction companies earmark additional funds for Thoroughbred aftercare The three major U.S. Thoroughbred auction companies will put in place policies this summer designed to double their current contributions to aftercare efforts." [ref=e88] [cursor=pointer]:
+                - /url: /news/auction-companies-earmark-additional-funds-thoroughbred-aftercare
+                - generic [ref=e89]:
+                  - generic [ref=e90]: Auction companies earmark additional funds for Thoroughbred aftercare
+                  - generic: The three major U.S. Thoroughbred auction companies will put in place policies this summer designed to double their current contributions to aftercare efforts.
+              - link [ref=e91] [cursor=pointer]:
+                - /url: /news/auction-companies-earmark-additional-funds-thoroughbred-aftercare
+                - img [ref=e93]
+            - generic [ref=e96]:
+              - generic [ref=e97]:
+                - link "Turf Paradise" [ref=e99] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/turf-paradise
+                - link "At long last, 9-year-old makes racing debut Timer Moses, age 9, is scheduled to have his first career start in an $8,500 claiming race for maidens age 3 and up at five furlongs at Turf Paradise on Friday." [ref=e100] [cursor=pointer]:
+                  - /url: /news/at-long-last-9-year-old-makes-racing-debut
+                  - generic [ref=e101]:
+                    - generic [ref=e102]: At long last, 9-year-old makes racing debut
+                    - generic: Timer Moses, age 9, is scheduled to have his first career start in an $8,500 claiming race for maidens age 3 and up at five furlongs at Turf Paradise on Friday.
+              - link [ref=e103] [cursor=pointer]:
+                - /url: /news/at-long-last-9-year-old-makes-racing-debut
+                - img [ref=e105]
+            - generic [ref=e108]:
+              - link "article to test webp format images Giving Castellano the only riding (or training) double in the series, Sweet Dani Girl ($6.80) drew off with flair when making all the running in this 1 1/16-mile race in a swift 1:40.87. A slight favorite in a full gate of 12 fillies and mares. DRF T..." [ref=e110] [cursor=pointer]:
+                - /url: /news/article-to-test-webp-format-images
+                - generic [ref=e111]:
+                  - generic [ref=e112]: article to test webp format images
+                  - generic: Giving Castellano the only riding (or training) double in the series, Sweet Dani Girl ($6.80) drew off with flair when making all the running in this 1 1/16-mile race in a swift 1:40.87. A slight favorite in a full gate of 12 fillies and mares. DRF T...
+              - link [ref=e113] [cursor=pointer]:
+                - /url: /news/article-to-test-webp-format-images
+                - img [ref=e115]
+            - generic [ref=e118]:
+              - generic [ref=e119]:
+                - link "Will Rogers Downs" [ref=e121] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/will-rogers-downs
+                - link "TP - Test Letta's Legacy tries two turns again in More Than Even Letta’s Legacy is an intimidating member of the Oklahoma-bred filly and mare division as a four-time stakes winner who has not lost a main-track sprint since November 2024. Eireann was a 10 1/4-length winner of a March 15 allowance at a mile at Will..." [ref=e122] [cursor=pointer]:
+                  - /url: /news/tp-test-lettas-legacy-tries-two-turns-again-in-more-than-even
+                  - generic [ref=e123]:
+                    - generic [ref=e124]: TP - Test Letta's Legacy tries two turns again in More Than Even
+                    - generic: Letta’s Legacy is an intimidating member of the Oklahoma-bred filly and mare division as a four-time stakes winner who has not lost a main-track sprint since November 2024. Eireann was a 10 1/4-length winner of a March 15 allowance at a mile at Will...
+              - link [ref=e125] [cursor=pointer]:
+                - /url: /news/tp-test-lettas-legacy-tries-two-turns-again-in-more-than-even
+                - img [ref=e127]
+            - generic [ref=e130]:
+              - generic [ref=e131]:
+                - link "Parx Racing" [ref=e133] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/parx-racing
+                - link "Jakarta back quick in Penn's Landing, one of the day's three stakes The one time Jakarta raced at Parx Racing, the consistent mare was a pacesetting winner of the $100,000 Mrs. Claus on Dec. 28. Pennsylvania-bred Jakarta returns Monday as the morning-line favorite in the Penn's Landing for fillies and mares at 6 1/2..." [ref=e134] [cursor=pointer]:
+                  - /url: /news/jakarta-back-quick-penns-landing-one-days-three-stakes
+                  - generic [ref=e135]:
+                    - generic [ref=e136]: Jakarta back quick in Penn's Landing, one of the day's three stakes
+                    - generic: The one time Jakarta raced at Parx Racing, the consistent mare was a pacesetting winner of the $100,000 Mrs. Claus on Dec. 28. Pennsylvania-bred Jakarta returns Monday as the morning-line favorite in the Penn's Landing for fillies and mares at 6 1/2...
+              - link [ref=e137] [cursor=pointer]:
+                - /url: /news/jakarta-back-quick-penns-landing-one-days-three-stakes
+                - img [ref=e139]
+            - generic [ref=e142]:
+              - generic [ref=e143]:
+                - link "Gulfstream Park" [ref=e145] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/gulfstream-park
+                - link "Jakarta sorprendió a todos en el Mrs. Claus Stakes After winning the KentuckyDerby wit Sovereignty last year, trainer Bill Mott is back with Chief Wallabee looking to become the first After winning the Kentucky Derby with Sovereignty test last year, trainer Bill Mott is back with Chief Wallabee looki..." [ref=e146] [cursor=pointer]:
+                  - /url: /news/jakarta-sorprendio-todos-en-el-mrs-claus-stakes
+                  - generic [ref=e147]:
+                    - generic [ref=e148]: Jakarta sorprendió a todos en el Mrs. Claus Stakes
+                    - generic: After winning the KentuckyDerby wit Sovereignty last year, trainer Bill Mott is back with Chief Wallabee looking to become the first After winning the Kentucky Derby with Sovereignty test last year, trainer Bill Mott is back with Chief Wallabee looki...
+              - link [ref=e149] [cursor=pointer]:
+                - /url: /news/jakarta-sorprendio-todos-en-el-mrs-claus-stakes
+                - img [ref=e151]
+            - generic [ref=e154]:
+              - link "TP Test - Monster work puts Chief Wallabee in top-contender conversation The NFL Draft begins Thursday night, and for weeks leading up to it, everyone is looking for tangible evidence of which player is the best fit for their team. The NFL Scouting Combine, held roughly two months out, plays a role in defining which colle..." [ref=e156] [cursor=pointer]:
+                - /url: /news/tp-test-monster-work-puts-chief-wallabee-in-top-contender-conversation
+                - generic [ref=e157]:
+                  - generic [ref=e158]: TP Test - Monster work puts Chief Wallabee in top-contender conversation
+                  - generic: The NFL Draft begins Thursday night, and for weeks leading up to it, everyone is looking for tangible evidence of which player is the best fit for their team. The NFL Scouting Combine, held roughly two months out, plays a role in defining which colle...
+              - link [ref=e159] [cursor=pointer]:
+                - /url: /news/tp-test-monster-work-puts-chief-wallabee-in-top-contender-conversation
+                - img [ref=e161]
+            - generic [ref=e164]:
+              - generic [ref=e165]:
+                - link "Gulfstream Park" [ref=e167] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/gulfstream-park
+                - link "Gulfstream adds stakes races for Florida-breds to spring, fall meets Gulfstream Park in Hallandale Beach, Fla., plans to add six $100,000 stakes for Florida-bred horses to its schedule this spring and will add four stakes for Florida-bred 2-year-olds in the fall, according to Tom Cannell, the president of the Florida..." [ref=e168] [cursor=pointer]:
+                  - /url: /news/gulfstream-adds-stakes-races-florida-breds-spring-fall-meets
+                  - generic [ref=e169]:
+                    - generic [ref=e170]: Gulfstream adds stakes races for Florida-breds to spring, fall meets
+                    - generic: Gulfstream Park in Hallandale Beach, Fla., plans to add six $100,000 stakes for Florida-bred horses to its schedule this spring and will add four stakes for Florida-bred 2-year-olds in the fall, according to Tom Cannell, the president of the Florida...
+              - link [ref=e171] [cursor=pointer]:
+                - /url: /news/gulfstream-adds-stakes-races-florida-breds-spring-fall-meets
+                - img [ref=e173]
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - link "Laurel Park" [ref=e179] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/laurel-park
+                - link "Capuano giving trio a distance test in Private Terms Gary Capuano is currently at Laurel Park, but those odds weren't good enough for the trainer in the $100,000 Private Terms Stakes on Saturday. Better make it a coin toss, as he has entered three of the six horses in the 1 1/16-mile race for 3-year-ol..." [ref=e180] [cursor=pointer]:
+                  - /url: /news/capuano-giving-trio-distance-test-private-terms
+                  - generic [ref=e181]:
+                    - generic [ref=e182]: Capuano giving trio a distance test in Private Terms
+                    - generic: Gary Capuano is currently at Laurel Park, but those odds weren't good enough for the trainer in the $100,000 Private Terms Stakes on Saturday. Better make it a coin toss, as he has entered three of the six horses in the 1 1/16-mile race for 3-year-ol...
+              - link [ref=e183] [cursor=pointer]:
+                - /url: /news/capuano-giving-trio-distance-test-private-terms
+                - img [ref=e185]
+      - generic [ref=e189]:
+        - heading "Featured Card with No Image (Now No limit)" [level=2] [ref=e190]
+        - generic [ref=e191]:
+          - generic [ref=e194]:
+            - link "Aintree" [ref=e196] [cursor=pointer]:
+              - /url: /horse-racing-tracks/aintree
+            - link "MK test article for aintree industry news and for the breeding news page" [ref=e197] [cursor=pointer]:
+              - /url: /news/mk-test-article-for-aintree-industry-news-and-for-the-breeding-news-page
+            - generic [ref=e198]: MK test article for aintree industry news and for the breeding news pageMK test article for aintree industry news and for the breeding news pageMK test article for aintree industry news and for the breeding news pageMK test article for aintree indust...
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - generic [ref=e202]:
+                - link "Tampa Bay Downs" [ref=e204] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/tampa-bay-downs
+                - link "Test Article - Editor Rights Michael Ball was 22 years old in 1980 when he trained a 3-year-old named Summer Advocate who he thought had potential to be a Kentucky Derby horse. Through April of his 3-year-old year, Summer Advocate was a multiple winner though his one stakes perf..." [ref=e205] [cursor=pointer]:
+                  - /url: /news/test-article-editor-rights
+                  - generic [ref=e206]:
+                    - generic [ref=e207]: Test Article - Editor Rights
+                    - generic: Michael Ball was 22 years old in 1980 when he trained a 3-year-old named Summer Advocate who he thought had potential to be a Kentucky Derby horse. Through April of his 3-year-old year, Summer Advocate was a multiple winner though his one stakes perf...
+              - link [ref=e208] [cursor=pointer]:
+                - /url: /news/test-article-editor-rights
+                - img [ref=e210]
+            - generic [ref=e213]:
+              - generic [ref=e214]:
+                - link "Turf Paradise" [ref=e216] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/turf-paradise
+                - link "Patrick Valenzuela, 63, named on three mounts at Turf Paradise on Monday Patrick Valenzuela, who began riding in 1978 and has won 4,372 races, including the 1989 Kentucky Derby and seven Breeders’ Cup races, but has had repeated disruptions to his career caused by substance abuse problems, has been named to ride three hor..." [ref=e217] [cursor=pointer]:
+                  - /url: /news/patrick-valenzuela-63-named-three-mounts-turf-paradise-monday
+                  - generic [ref=e218]:
+                    - generic [ref=e219]: Patrick Valenzuela, 63, named on three mounts at Turf Paradise on Monday
+                    - generic: Patrick Valenzuela, who began riding in 1978 and has won 4,372 races, including the 1989 Kentucky Derby and seven Breeders’ Cup races, but has had repeated disruptions to his career caused by substance abuse problems, has been named to ride three hor...
+              - link [ref=e220] [cursor=pointer]:
+                - /url: /news/patrick-valenzuela-63-named-three-mounts-turf-paradise-monday
+                - img [ref=e222]
+            - generic [ref=e225]:
+              - generic [ref=e226]:
+                - link "Santa Anita" [ref=e228] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/santa-anita
+                - link "Brad Free's Santa Anita Horses to Watch for the week of March 20-22, 2026 Here are the horses who caught handicapper and correspondent Brad Free's eye in the week that was at Santa Anita." [ref=e229] [cursor=pointer]:
+                  - /url: /news/brad-frees-santa-anita-horses-watch-week-march-20-22-2026
+                  - generic [ref=e230]:
+                    - generic [ref=e231]: Brad Free's Santa Anita Horses to Watch for the week of March 20-22, 2026
+                    - generic: Here are the horses who caught handicapper and correspondent Brad Free's eye in the week that was at Santa Anita.
+              - link [ref=e232] [cursor=pointer]:
+                - /url: /news/brad-frees-santa-anita-horses-watch-week-march-20-22-2026
+                - img [ref=e234]
+            - generic [ref=e237]:
+              - generic [ref=e238]:
+                - link "Gulfstream Park" [ref=e240] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/gulfstream-park
+                - link "Gulfstream adds stakes races for Florida-breds to spring, fall meets Gulfstream Park in Hallandale Beach, Fla., plans to add six $100,000 stakes for Florida-bred horses to its schedule this spring and will add four stakes for Florida-bred 2-year-olds in the fall, according to Tom Cannell, the president of the Florida..." [ref=e241] [cursor=pointer]:
+                  - /url: /news/gulfstream-adds-stakes-races-florida-breds-spring-fall-meets
+                  - generic [ref=e242]:
+                    - generic [ref=e243]: Gulfstream adds stakes races for Florida-breds to spring, fall meets
+                    - generic: Gulfstream Park in Hallandale Beach, Fla., plans to add six $100,000 stakes for Florida-bred horses to its schedule this spring and will add four stakes for Florida-bred 2-year-olds in the fall, according to Tom Cannell, the president of the Florida...
+              - link [ref=e244] [cursor=pointer]:
+                - /url: /news/gulfstream-adds-stakes-races-florida-breds-spring-fall-meets
+                - img [ref=e246]
+            - generic [ref=e249]:
+              - generic [ref=e250]:
+                - link "Laurel Park" [ref=e252] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/laurel-park
+                - link "Capuano giving trio a distance test in Private Terms Gary Capuano is currently at Laurel Park, but those odds weren't good enough for the trainer in the $100,000 Private Terms Stakes on Saturday. Better make it a coin toss, as he has entered three of the six horses in the 1 1/16-mile race for 3-year-ol..." [ref=e253] [cursor=pointer]:
+                  - /url: /news/capuano-giving-trio-distance-test-private-terms
+                  - generic [ref=e254]:
+                    - generic [ref=e255]: Capuano giving trio a distance test in Private Terms
+                    - generic: Gary Capuano is currently at Laurel Park, but those odds weren't good enough for the trainer in the $100,000 Private Terms Stakes on Saturday. Better make it a coin toss, as he has entered three of the six horses in the 1 1/16-mile race for 3-year-ol...
+              - link [ref=e256] [cursor=pointer]:
+                - /url: /news/capuano-giving-trio-distance-test-private-terms
+                - img [ref=e258]
+            - generic [ref=e261]:
+              - 'link "Aintree: I Am Maximus closes after final fence to take Grand National Ridden by Paul Townend for trainer Willie Mullins, I Am Maximus closed from about eighth after the 30th and final fence to take the lead in deep stretch. He rapidly pulled clear to win the win the $1.24 million Grand National by 7 1/2 lengths as the..." [ref=e263] [cursor=pointer]':
+                - /url: /news/aintree-i-am-maximus-closes-after-final-fence-take-grand-national
+                - generic [ref=e264]:
+                  - generic [ref=e265]: "Aintree: I Am Maximus closes after final fence to take Grand National"
+                  - generic: Ridden by Paul Townend for trainer Willie Mullins, I Am Maximus closed from about eighth after the 30th and final fence to take the lead in deep stretch. He rapidly pulled clear to win the win the $1.24 million Grand National by 7 1/2 lengths as the...
+              - link [ref=e266] [cursor=pointer]:
+                - /url: /news/aintree-i-am-maximus-closes-after-final-fence-take-grand-national
+                - img [ref=e268]
+            - generic [ref=e271]:
+              - generic [ref=e272]:
+                - link "Happy Valley" [ref=e274] [cursor=pointer]:
+                  - /url: /horse-racing-tracks/happy-valley
+                - link "Hong Kong Selections for Wednesday, March 25, 2026 Hong Kong Selections for Wednesday, March 25, 2026 at Happy Valley." [ref=e275] [cursor=pointer]:
+                  - /url: /news/hong-kong-selections-wednesday-march-25-2026
+                  - generic [ref=e276]:
+                    - generic [ref=e277]: Hong Kong Selections for Wednesday, March 25, 2026
+                    - generic: Hong Kong Selections for Wednesday, March 25, 2026 at Happy Valley.
+              - link [ref=e278] [cursor=pointer]:
+                - /url: /news/hong-kong-selections-wednesday-march-25-2026
+                - img [ref=e280]
+      - generic [ref=e284]:
+        - heading "Single News Section" [level=2] [ref=e285]
+        - generic [ref=e286]:
+          - generic [ref=e288]:
+            - img "Jakarta sorprendió a todos en el Mrs. Claus Stakes" [ref=e290]
+            - generic [ref=e291]:
+              - link "Gulfstream Park" [ref=e293] [cursor=pointer]:
+                - /url: /horse-racing-tracks/gulfstream-park
+              - link "Jakarta sorprendió a todos en el Mrs. Claus Stakes" [ref=e294] [cursor=pointer]:
+                - /url: /news/jakarta-sorprendio-todos-en-el-mrs-claus-stakes
+              - generic [ref=e295]: After winning the KentuckyDerby wit Sovereignty last year, trainer Bill Mott is back with Chief Wallabee looking to become the first After winning the Kentucky Derby with Sovereignty test last year, trainer Bill Mott is back with Chief Wallabee looki...
+          - generic [ref=e298]:
+            - generic [ref=e299]:
+              - link "Mountaineer" [ref=e301] [cursor=pointer]:
+                - /url: /horse-racing-tracks/mountaineer
+              - link "Brown applauds DeVaux for Derby win while thinking of Paladin Updated off Trainer Chad Brown said Golden Tempo’s victory in the Kentucky Derby was well-deserved by his former assistant Cherie DeVaux, who became the first female trainer to win the Kentucky Derby. DeVaux went out on her own in 2018 after working as Brown’s N..." [ref=e302] [cursor=pointer]:
+                - /url: /news/brown-applauds-devaux-for-derby-win-while-thinking-of-paladin
+                - generic [ref=e303]:
+                  - generic [ref=e304]: Brown applauds DeVaux for Derby win while thinking of Paladin Updated off
+                  - generic: Trainer Chad Brown said Golden Tempo’s victory in the Kentucky Derby was well-deserved by his former assistant Cherie DeVaux, who became the first female trainer to win the Kentucky Derby. DeVaux went out on her own in 2018 after working as Brown’s N...
+            - link [ref=e305] [cursor=pointer]:
+              - /url: /news/brown-applauds-devaux-for-derby-win-while-thinking-of-paladin
+              - img [ref=e307]
+      - generic [ref=e311]:
+        - generic [ref=e312]:
+          - generic [ref=e313]: DRF Recommends
+          - link "View all Offers" [ref=e314] [cursor=pointer]:
+            - /url: https://newbie.drf.com
+            - text: View all Offers
+            - img [ref=e315]
+        - generic [ref=e318]:
+          - generic [ref=e321]:
+            - link "Up to $1,500" [ref=e325] [cursor=pointer]:
+              - /url: https://sbtest.drf.com/horse-racing-tracks/hong-kong-racing
+              - article "Up to $1,500" [ref=e327]:
+                - generic [ref=e328]:
+                  - img "Up to $1,500" [ref=e330]
+                  - generic [ref=e332]:
+                    - img "Up to $1,500" [ref=e334]
+                    - heading "Up to $1,500" [level=1] [ref=e335]
+                  - paragraph [ref=e337]:
+                    - text: "Weekend Card Includes:"
+                    - text: Daily Pick 4, 5, & 6s | Turf Pick 3 Rolling Doubles | 15% Takeout and more
+            - article [ref=e342]
+            - article [ref=e349]:
+              - generic [ref=e356]:
+                - link [ref=e358] [cursor=pointer]:
+                  - /url: https://nexus-ondemand.linkengine.io/link/betmgm-sportsbook-v3/?pid=drf&cid=betmgm-sportsbook-v13&tag=operator-column-logo&aid=betmgm-sportsbook&geo=IN-*&br=chrome&dt=desktop&uid=5e66cfb0-2d03-421b-bd19-b3561e410dd3&ref=&ref_og=https%3A%2F%2Fsbtest.drf.com%2F&pu=https%3A%2F%2Fsbtest.drf.com%2F&ns=true&bsid=0422657c-3bf5-465e-94cf-e15beeffc92e&nu=true&ch=e9b773540d14615d
+                  - img [ref=e359]
+                - generic [ref=e360]:
+                  - generic [ref=e361]: BetMGM Sportsbook
+                  - generic [ref=e362]:
+                    - strong [ref=e363]: Up to $1,500
+                    - generic [ref=e364]:
+                      - text: "Use Bonus Code:"
+                      - strong [ref=e365]: DEALBETS
+                - generic [ref=e367]: 21+. Gambling Problem? Call 1-800-BETS-OFF
+                - generic [ref=e368]:
+                  - generic [ref=e369] [cursor=pointer]: Copy Code
+                  - link [ref=e370] [cursor=pointer]:
+                    - /url: https://nexus-ondemand.linkengine.io/link/betmgm-sportsbook-v3/?pid=drf&cid=betmgm-sportsbook-v13&tag=action-column-link&aid=betmgm-sportsbook&geo=IN-*&br=chrome&dt=desktop&uid=5e66cfb0-2d03-421b-bd19-b3561e410dd3&ref=&ref_og=https%3A%2F%2Fsbtest.drf.com%2F&pu=https%3A%2F%2Fsbtest.drf.com%2F&ns=true&bsid=0422657c-3bf5-465e-94cf-e15beeffc92e&nu=true&ch=e9b773540d14615d
+                    - text: Play Now
+            - link [ref=e374] [cursor=pointer]:
+              - /url: https://sbtest.drf.com/horse-racing-tracks/hong-kong-racing
+              - article [ref=e376]:
+                - generic [ref=e377]:
+                  - img [ref=e379]
+                  - generic [ref=e381]:
+                    - img [ref=e383]
+                    - heading [level=1] [ref=e384]: Closing Weekend at Keenland
+                  - paragraph [ref=e386]: "Weekend Card Includes: Daily Pick 4, 5, & 6s | Synthetic Pick 3 Rolling"
+            - link [ref=e390] [cursor=pointer]:
+              - /url: https://sbtest.drf.com/horse-racing-tracks/hong-kong-racing
+              - article [ref=e392]:
+                - generic [ref=e393]:
+                  - img [ref=e395]
+                  - generic [ref=e397]:
+                    - img [ref=e399]
+                    - heading [level=1] [ref=e400]: Closing card 3
+                  - paragraph [ref=e402]: "Weekend Card Includes: Daily Pick 4, 5, & 6s | Synthetic Pick 3 Rolling"
+          - generic [ref=e403]:
+            - button "Previous slide" [disabled] [ref=e404]:
+              - img [ref=e405]
+            - button "Next slide" [ref=e407] [cursor=pointer]:
+              - img [ref=e408]
+      - generic [ref=e411]:
+        - generic [ref=e412]:
+          - heading "DRF TV" [level=2] [ref=e413]
+          - button "Select a playlist" [ref=e415] [cursor=pointer]:
+            - generic [ref=e416]: Select a playlist
+            - img [ref=e417]
+        - heading "Error loading playlists. Please try again later." [level=5] [ref=e420]
+      - generic [ref=e421]:
+        - generic [ref=e422]:
+          - heading "Featured Products" [level=2] [ref=e423]
+          - generic [ref=e424]:
+            - generic [ref=e427]:
+              - link "DRF PPs - Access details" [ref=e432] [cursor=pointer]:
+                - /url: https://dev.drf.com/pp-details/01-12-2026/PRX/1/D/USA?currentrace=true
+                - generic [ref=e433]:
+                  - generic [ref=e434]:
+                    - generic [ref=e435]:
+                      - img [ref=e436]
+                      - heading "DRF PPs" [level=4] [ref=e440]
+                    - generic:
+                      - img
+                  - paragraph [ref=e442]: Access details
+              - link "DRF AIB - Access details with AIB now" [ref=e447] [cursor=pointer]:
+                - /url: https://ai.drf.com/
+                - generic [ref=e448]:
+                  - generic [ref=e449]:
+                    - generic [ref=e450]:
+                      - img [ref=e451]
+                      - heading "DRF AIB" [level=4] [ref=e455]
+                    - generic:
+                      - img
+                  - paragraph [ref=e457]: Access details with AIB now
+              - link "DRF Entries - Access details of race entries" [ref=e462] [cursor=pointer]:
+                - /url: https://dev.drf.com/race-entries
+                - generic [ref=e463]:
+                  - generic [ref=e464]:
+                    - generic [ref=e465]:
+                      - img [ref=e466]
+                      - heading "DRF Entries" [level=4] [ref=e469]
+                    - generic:
+                      - img
+                  - paragraph [ref=e471]: Access details of race entries
+              - link "DRF Results - Access details of race results" [ref=e476] [cursor=pointer]:
+                - /url: https://dev.drf.com/race-results
+                - generic [ref=e477]:
+                  - generic [ref=e478]:
+                    - generic [ref=e479]:
+                      - img [ref=e480]
+                      - heading "DRF Results" [level=4] [ref=e483]
+                    - generic:
+                      - img
+                  - paragraph [ref=e485]: Access details of race results
+              - link [ref=e490] [cursor=pointer]:
+                - /url: https://dev.drf.com/race-entries
+                - generic [ref=e491]:
+                  - generic [ref=e492]:
+                    - generic [ref=e493]:
+                      - img [ref=e494]
+                      - heading [level=4] [ref=e497]: DRF Entries 5th
+                    - generic:
+                      - img
+                  - paragraph [ref=e499]: Access details of race entries
+              - link [ref=e504] [cursor=pointer]:
+                - /url: https://dev.drf.com/race-results
+                - generic [ref=e505]:
+                  - generic [ref=e506]:
+                    - generic [ref=e507]:
+                      - img [ref=e508]
+                      - heading [level=4] [ref=e511]: DRF Results 6th
+                    - generic:
+                      - img
+                  - paragraph [ref=e513]: Access details of race results
+              - link [ref=e518] [cursor=pointer]:
+                - /url: https://dev.drf.com/race-results
+                - generic [ref=e519]:
+                  - generic [ref=e520]:
+                    - generic [ref=e521]:
+                      - img [ref=e522]
+                      - heading [level=4] [ref=e525]: DRF Results 7th
+                    - generic:
+                      - img
+                  - paragraph [ref=e527]: Access details of race results
+            - generic [ref=e528]:
+              - button "Previous slide" [disabled] [ref=e529]:
+                - img [ref=e530]
+              - button "Next slide" [ref=e532] [cursor=pointer]:
+                - img [ref=e533]
+        - region "Advertisement" [ref=e536]
+      - generic [ref=e538]:
+        - generic [ref=e539]:
+          - heading "Tracks News" [level=2] [ref=e540]
+          - button "View more tracks" [ref=e542] [cursor=pointer]:
+            - generic [ref=e543]: View more tracks
+            - img [ref=e544]
+        - generic [ref=e548]:
+          - generic [ref=e549]:
+            - link "Fair Grounds" [ref=e550] [cursor=pointer]:
+              - /url: /horse-racing-tracks/fair-grounds
+              - heading "Fair Grounds" [level=3] [ref=e551]
+            - list [ref=e552]:
+              - listitem [ref=e553]:
+                - link "Journalism works five furlongs in prep for comeback" [ref=e554] [cursor=pointer]:
+                  - /url: /news/journalism-works-five-furlongs-prep-comeback
+              - listitem [ref=e555]:
+                - link "Sovereignty, Journalism highlight six-horse field for Oaklawn Handicap" [ref=e556] [cursor=pointer]:
+                  - /url: /news/sovereignty-journalism-highlight-six-horse-field-oaklawn-stakes
+              - listitem [ref=e557]:
+                - link "Sha Tin selections for Sunday, Oct. 18, 2020 Test CK editor updated" [ref=e558] [cursor=pointer]:
+                  - /url: /news/sha-tin-selections-for-sunday-oct-18-2020-test-ck
+              - listitem [ref=e559]:
+                - link "dummy article to test new plugin" [ref=e560] [cursor=pointer]:
+                  - /url: /news/dummy-article-to-test-new-plugin
+          - generic [ref=e561]:
+            - link "Turf Paradise" [ref=e562] [cursor=pointer]:
+              - /url: /horse-racing-tracks/turf-paradise
+              - heading "Turf Paradise" [level=3] [ref=e563]
+            - list [ref=e564]:
+              - listitem [ref=e565]:
+                - link "Sha Tin selections for Sunday, Oct. 18, 2020 Test CK editor updated" [ref=e566] [cursor=pointer]:
+                  - /url: /news/sha-tin-selections-for-sunday-oct-18-2020-test-ck
+              - listitem [ref=e567]:
+                - link "Sovereignty, Journalism highlight six-horse field for Oaklawn Handicap" [ref=e568] [cursor=pointer]:
+                  - /url: /news/sovereignty-journalism-highlight-six-horse-field-oaklawn-stakes
+              - listitem [ref=e569]:
+                - link "dummy article to test new plugin" [ref=e570] [cursor=pointer]:
+                  - /url: /news/dummy-article-to-test-new-plugin
+              - listitem [ref=e571]:
+                - link "Kings River Knight following a familiar route into Bertrando Stakes" [ref=e572] [cursor=pointer]:
+                  - /url: /news/kings-river-knight-following-a-familiar-route-into-bertrando-stakes
+          - generic [ref=e573]:
+            - link "Del Mar" [ref=e574] [cursor=pointer]:
+              - /url: /horse-racing-tracks/del-mar
+              - heading "Del Mar" [level=3] [ref=e575]
+            - list [ref=e576]:
+              - listitem [ref=e577]:
+                - link "Super Corredora sidelined with illness" [ref=e578] [cursor=pointer]:
+                  - /url: /news/super-corredora-sidelined-after-spiking-fever
+              - listitem [ref=e579]:
+                - link "Brad Free's Santa Anita Horses to Watch for the week of March 20-22, 2026" [ref=e580] [cursor=pointer]:
+                  - /url: /news/brad-frees-santa-anita-horses-watch-week-march-20-22-2026
+              - listitem [ref=e581]:
+                - link "Determined Kingdom seeks return to last year's form in Ben's Cat" [ref=e582] [cursor=pointer]:
+                  - /url: /news/determined-kingdom-seeks-return-to-last-years-form-in-bens-cat
+              - listitem [ref=e583]:
+                - link "Friend Ofthe Devil will be flying on front end in stallion stakes" [ref=e584] [cursor=pointer]:
+                  - /url: /news/friend-ofthe-devil-will-be-flying-on-front-end-in-stallion-stakes
+          - generic [ref=e585]:
+            - link "Woodbine" [ref=e586] [cursor=pointer]:
+              - /url: /horse-racing-tracks/woodbine
+              - heading "Woodbine" [level=3] [ref=e587]
+            - list [ref=e588]:
+              - listitem [ref=e589]:
+                - link "Epona's Hope another likely favorite winner in Goldwood" [ref=e590] [cursor=pointer]:
+                  - /url: /news/eponas-hope-another-likely-favorite-winner-in-goldwood
+              - listitem [ref=e591]:
+                - 'link "Woodbine Mohawk Park: Mohawk Million slot draw set for Thursday" [ref=e592] [cursor=pointer]':
+                  - /url: /news/woodbine-mohawk-park-mohawk-million-slot-draw-set-thursday
+              - listitem [ref=e593]:
+                - 'link "Woodbine Mohawk Park: Analysis for Sunday 3/22" [ref=e594] [cursor=pointer]':
+                  - /url: /news/woodbine-mohawk-park-analysis-sunday-322
+              - listitem [ref=e595]:
+                - 'link "Woodbine Mohawk Park: Menary has two chances in New Holland opening leg" [ref=e596] [cursor=pointer]':
+                  - /url: /news/woodbine-mohawk-park-menary-has-two-chances-new-holland-opening-leg
+          - generic [ref=e597]:
+            - link "Churchill Downs" [ref=e598] [cursor=pointer]:
+              - /url: /horse-racing-tracks/churchill-downs
+              - heading "Churchill Downs" [level=3] [ref=e599]
+            - list [ref=e600]:
+              - listitem [ref=e601]:
+                - link "HISA and Churchill Downs Inc. reach agreement on unpaid dues dispute" [ref=e602] [cursor=pointer]:
+                  - /url: /news/hisa-and-churchill-downs-inc-reach-agreement-unpaid-dues-dispute
+              - listitem [ref=e603]:
+                - link "Churchill appeals HISA ruling, requests stay" [ref=e604] [cursor=pointer]:
+                  - /url: /news/churchill-appeals-hisa-ruling-requests-stay
+          - generic [ref=e605]:
+            - link "Delaware Park" [ref=e606] [cursor=pointer]:
+              - /url: /horse-racing-tracks/delaware-park
+              - heading "Delaware Park" [level=3] [ref=e607]
+            - list [ref=e608]:
+              - listitem [ref=e609]:
+                - link "Nearing Tampa record, Marin will be based in Delaware this summer" [ref=e610] [cursor=pointer]:
+                  - /url: /news/nearing-tampa-record-marin-will-be-based-delaware-summer
+          - generic [ref=e611]:
+            - link "Albuquerque" [ref=e612] [cursor=pointer]:
+              - /url: /horse-racing-tracks/albuquerque
+              - heading "Albuquerque" [level=3] [ref=e613]
+            - list [ref=e614]:
+              - listitem [ref=e615]:
+                - link "Sovereignty, Journalism highlight six-horse field for Oaklawn Handicap" [ref=e616] [cursor=pointer]:
+                  - /url: /news/sovereignty-journalism-highlight-six-horse-field-oaklawn-stakes
+          - generic [ref=e617]:
+            - link "BREEDERS CUP JUVENILE FILLIES - DISTAFF DOUBLE" [ref=e618] [cursor=pointer]:
+              - /url: /horse-racing-tracks/breeders-cup-juvenile-fillies-distaff-double
+              - heading "BREEDERS CUP JUVENILE FILLIES - DISTAFF DOUBLE" [level=3] [ref=e619]
+            - list [ref=e620]:
+              - listitem [ref=e621]:
+                - link "Friend Ofthe Devil will be flying on front end in stallion stakes" [ref=e622] [cursor=pointer]:
+                  - /url: /news/friend-ofthe-devil-will-be-flying-on-front-end-in-stallion-stakes
+      - generic [ref=e624]:
+        - generic [ref=e625]:
+          - generic [ref=e626]:
+            - button "Entries" [ref=e627] [cursor=pointer]:
+              - generic [ref=e628]: Entries
+            - button "Results" [ref=e630] [cursor=pointer]:
+              - generic [ref=e631]: Results
+          - link "View all entries" [ref=e633] [cursor=pointer]:
+            - /url: https://dev.drf.com/race-entries
+            - text: View all entries
+            - img [ref=e634]
+        - tabpanel [ref=e638]:
+          - generic [ref=e639]:
+            - generic [ref=e640]:
+              - generic [ref=e642]:
+                - img [ref=e644]
+                - generic [ref=e646]:
+                  - heading "DRF Racing Calendar" [level=4] [ref=e647]
+                  - paragraph [ref=e648]: Our daily calendar for all North American Thoroughbred Racing.
+              - button "Select date" [ref=e651] [cursor=pointer]:
+                - generic [ref=e652]: Today
+                - img [ref=e653]
+            - generic [ref=e656]:
+              - generic [ref=e659]:
+                - generic [ref=e664]:
+                  - generic [ref=e665]:
+                    - generic [ref=e666]:
+                      - generic [ref=e668]: Race of the day
+                      - generic "Race info" [ref=e669] [cursor=pointer]:
+                        - img [ref=e670]
+                    - generic [ref=e673]:
+                      - generic [ref=e675]: Race 7
+                      - generic [ref=e676]:
+                        - img [ref=e677]
+                        - generic [ref=e680]: 7:54 PM ET
+                    - generic [ref=e681]:
+                      - generic [ref=e682]:
+                        - generic [ref=e683]: Class
+                        - button "Claiming" [ref=e684] [cursor=pointer]
+                      - generic [ref=e685]:
+                        - generic [ref=e686]: Purse
+                        - generic [ref=e687]: $134K
+                      - generic [ref=e688]:
+                        - generic [ref=e689]: Surface
+                        - generic [ref=e690]: Turf
+                      - generic [ref=e691]:
+                        - generic [ref=e692]: Distance
+                        - generic [ref=e693]: 5 1/2F
+                      - generic [ref=e694]:
+                        - generic [ref=e695]: Field Size
+                        - generic [ref=e696]: Huge
+                  - link "Get Free PPs" [ref=e698] [cursor=pointer]:
+                    - /url: https://dev.drf.com/pp-details/05-28-2026/CD/7/D/USA
+                - generic [ref=e703]:
+                  - generic [ref=e704]:
+                    - generic [ref=e705]: Track
+                    - generic [ref=e706]: Race Time
+                  - generic [ref=e707]:
+                    - generic [ref=e708]:
+                      - button "Add to favorites" [ref=e709] [cursor=pointer]:
+                        - img [ref=e711]
+                      - link "Belterra Park (opens in a new tab)" [ref=e714] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/BTP/country/USA/date/05-28-2026
+                        - generic [ref=e715]: Belterra Park
+                    - generic [ref=e716]:
+                      - generic [ref=e717]:
+                        - generic [ref=e718]: R1-
+                        - generic [ref=e719]: 12:35 PM ET
+                      - link "Get PPs (opens in a new tab)" [ref=e720] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/BTP/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e721]:
+                    - generic [ref=e722]:
+                      - button "Add to favorites" [ref=e723] [cursor=pointer]:
+                        - img [ref=e725]
+                      - link "Charles Town (opens in a new tab)" [ref=e728] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/CT/country/USA/date/05-28-2026
+                        - generic [ref=e729]: Charles Town
+                    - generic [ref=e730]:
+                      - generic [ref=e731]:
+                        - generic [ref=e732]: R1-
+                        - generic [ref=e733]: 7:00 PM ET
+                      - link "Get PPs (opens in a new tab)" [ref=e734] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/CT/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e735]:
+                    - generic [ref=e736]:
+                      - button "Add to favorites" [ref=e737] [cursor=pointer]:
+                        - img [ref=e739]
+                      - link "Churchill Downs (opens in a new tab)" [ref=e742] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/CD/country/USA/date/05-28-2026
+                        - generic [ref=e743]: Churchill Downs
+                    - generic [ref=e744]:
+                      - generic [ref=e745]:
+                        - generic [ref=e746]: R1-
+                        - generic [ref=e747]: 5:00 PM ET
+                      - link "Get PPs (opens in a new tab)" [ref=e748] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/CD/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e749]:
+                    - generic [ref=e750]:
+                      - button "Add to favorites" [ref=e751] [cursor=pointer]:
+                        - img [ref=e753]
+                      - link "Delaware Park (opens in a new tab)" [ref=e756] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/DEL/country/USA/date/05-28-2026
+                        - generic [ref=e757]: Delaware Park
+                    - generic [ref=e758]:
+                      - generic [ref=e759]:
+                        - generic [ref=e760]: R1-
+                        - generic [ref=e761]: 12:20 PM ET
+                      - link "Get PPs (opens in a new tab)" [ref=e762] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/DEL/1/D/USA
+                        - text: Get PPs
+                - generic [ref=e767]:
+                  - generic [ref=e768]:
+                    - generic [ref=e769]: Track
+                    - generic [ref=e770]: Race Time
+                  - generic [ref=e771]:
+                    - generic [ref=e772]:
+                      - button [ref=e773] [cursor=pointer]:
+                        - img [ref=e775]
+                      - link [ref=e778] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/DED/country/USA/date/05-28-2026
+                        - generic [ref=e779]: Delta Downs
+                    - generic [ref=e780]:
+                      - generic [ref=e781]:
+                        - generic [ref=e782]: R1-
+                        - generic [ref=e783]: 7:15 PM ET
+                      - link [ref=e784] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/DED/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e785]:
+                    - generic [ref=e786]:
+                      - button [ref=e787] [cursor=pointer]:
+                        - img [ref=e789]
+                      - link [ref=e792] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/EVD/country/USA/date/05-28-2026
+                        - generic [ref=e793]: Evangeline Downs
+                    - generic [ref=e794]:
+                      - generic [ref=e795]:
+                        - generic [ref=e796]: R1-
+                        - generic [ref=e797]: 6:15 PM ET
+                      - link [ref=e798] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/EVD/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e799]:
+                    - generic [ref=e800]:
+                      - button [ref=e801] [cursor=pointer]:
+                        - img [ref=e803]
+                      - link [ref=e806] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/HAW/country/USA/date/05-28-2026
+                        - generic [ref=e807]: Hawthorne
+                    - generic [ref=e808]:
+                      - generic [ref=e809]:
+                        - generic [ref=e810]: R1-
+                        - generic [ref=e811]: 3:38 PM ET
+                      - link [ref=e812] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/HAW/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e813]:
+                    - generic [ref=e814]:
+                      - button [ref=e815] [cursor=pointer]:
+                        - img [ref=e817]
+                      - link [ref=e820] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/IND/country/USA/date/05-28-2026
+                        - generic [ref=e821]: Horseshoe Indianapolis
+                    - generic [ref=e822]:
+                      - generic [ref=e823]:
+                        - generic [ref=e824]: R1-
+                        - generic [ref=e825]: 2:10 PM ET
+                      - link [ref=e826] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/IND/1/D/USA
+                        - text: Get PPs
+                - generic [ref=e831]:
+                  - generic [ref=e832]:
+                    - generic [ref=e833]: Track
+                    - generic [ref=e834]: Race Time
+                  - generic [ref=e835]:
+                    - generic [ref=e836]:
+                      - button [ref=e837] [cursor=pointer]:
+                        - img [ref=e839]
+                      - link [ref=e842] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/PEN/country/USA/date/05-28-2026
+                        - generic [ref=e843]: Penn National
+                    - generic [ref=e844]:
+                      - generic [ref=e845]:
+                        - generic [ref=e846]: R1-
+                        - generic [ref=e847]: 5:45 PM ET
+                      - link [ref=e848] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/PEN/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e849]:
+                    - generic [ref=e850]:
+                      - button [ref=e851] [cursor=pointer]:
+                        - img [ref=e853]
+                      - link [ref=e856] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/RP/country/USA/date/05-28-2026
+                        - generic [ref=e857]: Remington Park
+                    - generic [ref=e858]:
+                      - generic [ref=e859]:
+                        - generic [ref=e860]: R1-
+                        - generic [ref=e861]: 7:00 PM ET
+                      - link [ref=e862] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/RP/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e863]:
+                    - generic [ref=e864]:
+                      - button [ref=e865] [cursor=pointer]:
+                        - img [ref=e867]
+                      - link [ref=e870] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/HOU/country/USA/date/05-28-2026
+                        - generic [ref=e871]: Sam Houston
+                    - generic [ref=e872]:
+                      - generic [ref=e873]:
+                        - generic [ref=e874]: R1-
+                        - generic [ref=e875]: 6:30 PM ET
+                      - link [ref=e876] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/HOU/1/D/USA
+                        - text: Get PPs
+                  - generic [ref=e877]:
+                    - generic [ref=e878]:
+                      - button [ref=e879] [cursor=pointer]:
+                        - img [ref=e881]
+                      - link [ref=e884] [cursor=pointer]:
+                        - /url: https://dev.drf.com/race-entries/track/TDN/country/USA/date/05-28-2026
+                        - generic [ref=e885]: Thistledown
+                    - generic [ref=e886]:
+                      - generic [ref=e887]:
+                        - generic [ref=e888]: R1-
+                        - generic [ref=e889]: 12:50 PM ET
+                      - link [ref=e890] [cursor=pointer]:
+                        - /url: https://dev.drf.com/pp-details/05-28-2026/TDN/1/D/USA
+                        - text: Get PPs
+              - generic [ref=e891]:
+                - button "Previous slide" [disabled] [ref=e892]:
+                  - img [ref=e893]
+                - button "Next slide" [ref=e895] [cursor=pointer]:
+                  - img [ref=e896]
+    - generic [ref=e898]:
+      - generic [ref=e899]:
+        - generic [ref=e900]:
+          - generic [ref=e901]:
+            - heading "Stay Updated" [level=5] [ref=e902]
+            - paragraph [ref=e903]: Get the latest racing news, expert picks, and exclusive analysis delivered to your inbox.
+          - link "Sign Up for Newsletter" [ref=e904] [cursor=pointer]:
+            - /url: https://membercenterdev.drf.com/email-preferences-center
+            - img [ref=e905]
+            - generic [ref=e907]: Sign Up for Newsletter
+        - generic [ref=e909]:
+          - generic [ref=e910]:
+            - paragraph [ref=e911]: Interested in News?
+            - link "Open Google search preferences" [ref=e912] [cursor=pointer]:
+              - /url: https://www.google.com/
+              - img "Open Google search preferences" [ref=e913]
+          - generic [ref=e914]:
+            - paragraph [ref=e915]: Download DRF app on your smartphone.
+            - generic [ref=e916]:
+              - link "Download the Daily Racing Form app on the Apple App Store" [ref=e917] [cursor=pointer]:
+                - /url: https://www.apple.com/
+                - img "Download the Daily Racing Form app on the Apple App Store" [ref=e918]
+              - link "ownload the Daily Racing Form app on the Google Play Store" [ref=e919] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps?hl=en_GB
+                - img "ownload the Daily Racing Form app on the Google Play Store" [ref=e920]
+      - generic [ref=e923]:
+        - generic [ref=e924]:
+          - heading "Events" [level=3] [ref=e925]
+          - list [ref=e926]:
+            - listitem [ref=e927]:
+              - link "Breeders’ Cup" [ref=e928] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e929]:
+              - link "Hong Kong" [ref=e930] [cursor=pointer]:
+                - /url: https://dev.drf.com/horse-racing-tracks/hong-kong-racing
+            - listitem [ref=e931]:
+              - link "Site-config-test" [ref=e932] [cursor=pointer]:
+                - /url: https://dev.drf.com/updated
+        - generic [ref=e933]:
+          - heading "news" [level=3] [ref=e934]
+          - list [ref=e935]:
+            - listitem [ref=e936]:
+              - link "Racing of the Day" [ref=e937] [cursor=pointer]:
+                - /url: https://www.drf.com/race-of-the-day
+            - listitem [ref=e938]:
+              - link "Track" [ref=e939] [cursor=pointer]:
+                - /url: /news/racing-caucus-holds-first-meeting
+            - listitem [ref=e940]:
+              - link "Top Headlines" [ref=e941] [cursor=pointer]:
+                - /url: /news/racing-caucus-holds-first-meeting
+            - listitem [ref=e942]:
+              - link "Race Previews" [ref=e943] [cursor=pointer]:
+                - /url: /news/racing-caucus-holds-first-meeting
+        - generic [ref=e944]:
+          - heading "tracks" [level=3] [ref=e945]
+          - list [ref=e946]:
+            - listitem [ref=e947]:
+              - link "Belmont at the Big A" [ref=e948] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e949]:
+              - link "Churchill Downs" [ref=e950] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e951]:
+              - link "Gulfstream Park" [ref=e952] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e953]:
+              - link "Laurel Park" [ref=e954] [cursor=pointer]:
+                - /url: https://www.drf.com/horse-racing-tracks/laurel-park
+            - listitem [ref=e955]:
+              - link "Woodbine" [ref=e956] [cursor=pointer]:
+                - /url: /about
+        - generic [ref=e957]:
+          - heading "handicapping & PPs" [level=3] [ref=e958]
+          - list [ref=e959]:
+            - listitem [ref=e960]:
+              - link "DRF Classic PPs" [ref=e961] [cursor=pointer]:
+                - /url: https://www.drf.com/classic-pp
+            - listitem [ref=e962]:
+              - link "Formulator PPs" [ref=e963] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e964]:
+              - link "TimeformUS PPs" [ref=e965] [cursor=pointer]:
+                - /url: /news/racing-caucus-holds-first-meeting
+            - listitem [ref=e966]:
+              - link "Daily Racing Program" [ref=e967] [cursor=pointer]:
+                - /url: /news/racing-caucus-holds-first-meeting
+            - listitem [ref=e968]:
+              - link "DRF Picks" [ref=e969] [cursor=pointer]:
+                - /url: /news/racing-caucus-holds-first-meeting
+        - generic [ref=e971]:
+          - link "Purchase PPs" [ref=e972] [cursor=pointer]:
+            - /url: https://shop.drf.com/drf-formulator-pps
+          - link "Drf en espanol (site-config-test)" [ref=e973] [cursor=pointer]:
+            - /url: https://drfenespanol.com/
+          - link "preference center" [ref=e974] [cursor=pointer]:
+            - /url: https://membercenterdev.drf.com
+      - generic [ref=e975]:
+        - paragraph [ref=e976]:
+          - generic [ref=e977]: © 2026 Daily Racing Form.
+          - generic [ref=e978]: All rights reserved.
+        - generic [ref=e980]:
+          - generic [ref=e981]:
+            - link "Careers" [ref=e983] [cursor=pointer]:
+              - /url: https://www.drf.com/
+            - link "Help" [ref=e985] [cursor=pointer]:
+              - /url: https://help.drf.com/hc/en-us
+            - link "Terms" [ref=e987] [cursor=pointer]:
+              - /url: https://www.google.com/
+            - link "Privacy" [ref=e989] [cursor=pointer]:
+              - /url: https://www.google.com/
+          - generic [ref=e990]:
+            - link "Social media link" [ref=e991] [cursor=pointer]:
+              - /url: https://www.facebook.com/Dailyracingform/
+              - img [ref=e992]
+            - link "Social media link" [ref=e994] [cursor=pointer]:
+              - /url: https://www.instagram.com/DRF
+              - img [ref=e995]
+            - link "Social media link" [ref=e998] [cursor=pointer]:
+              - /url: https://www.x.com/DRF
+              - img [ref=e999]
+            - link "Social media link" [ref=e1002] [cursor=pointer]:
+              - /url: /news/article-generated-with-plugin
+              - img [ref=e1003]
+  - iframe
+```

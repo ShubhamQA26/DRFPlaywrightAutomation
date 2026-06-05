@@ -1,0 +1,2 @@
+DRF Recommends Header Text: DRF Recommends
+View All Offers Link Text: View all Offers

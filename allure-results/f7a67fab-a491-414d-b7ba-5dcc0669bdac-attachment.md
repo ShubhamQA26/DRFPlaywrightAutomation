@@ -1,0 +1,612 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Go to homepage" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "Logo" [ref=e6]
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - button "Toggle calendar" [ref=e9] [cursor=pointer]:
+            - img [ref=e11]
+            - generic [ref=e14]: Past Performance
+        - listitem [ref=e15]:
+          - link "News & Info" [ref=e16] [cursor=pointer]:
+            - /url: https://dev.drf.com/news/all-news
+            - img [ref=e18]
+            - generic [ref=e20]: News & Info
+        - listitem [ref=e21]:
+          - link "Shop Now" [ref=e22] [cursor=pointer]:
+            - /url: https://shopdev.drf.com
+            - img [ref=e24]
+            - generic [ref=e29]: Shop Now
+        - listitem [ref=e30]:
+          - generic "login" [ref=e31] [cursor=pointer]: Login/Sign Up
+    - navigation "Main navigation" [ref=e32]:
+      - list [ref=e35]:
+        - link "Handicapping & PPs" [ref=e36] [cursor=pointer]:
+          - /url: https://dev.drf.com/classic-pp
+        - link "News & Info" [ref=e37] [cursor=pointer]:
+          - /url: https://dev.drf.com/news/all-news
+        - link "Breeder's Cup" [ref=e38] [cursor=pointer]:
+          - /url: https://dev.drf.com/breeders-cup
+        - link "Bet on Sports" [ref=e39] [cursor=pointer]:
+          - /url: https://wcmsdev.drf.com/sports-betting/
+        - link "Kentucky Derby" [ref=e40] [cursor=pointer]:
+          - /url: https://dev.drf.com/derby-watch
+        - link "Hong Kong" [ref=e41] [cursor=pointer]:
+          - /url: https://dev.drf.com/horse-racing-tracks/hong-kong-racing
+        - link "Entries" [ref=e42] [cursor=pointer]:
+          - /url: https://dev.drf.com/race-entries
+        - link "Results" [ref=e43] [cursor=pointer]:
+          - /url: https://dev.drf.com/race-results
+        - link "Harness" [ref=e44] [cursor=pointer]:
+          - /url: https://dev.drf.com/see-harness
+        - link "New to the Derby?" [ref=e45] [cursor=pointer]:
+          - /url: https://newbiedev.drf.com
+        - link "Breeding" [ref=e46] [cursor=pointer]:
+          - /url: https://dev.drf.com/breeding
+        - listitem [ref=e47]:
+          - button "Open menu" [ref=e48] [cursor=pointer]:
+            - img [ref=e49]
+  - generic [ref=e51]:
+    - generic [ref=e52]:
+      - heading "DRF Past Performances" [level=2] [ref=e53]
+      - generic [ref=e57]:
+        - generic [ref=e59]:
+          - link "Featured Tracks" [ref=e61] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e62]:
+              - img [ref=e63]
+              - generic [ref=e65]: Featured Tracks
+            - img [ref=e66]
+          - list [ref=e69]:
+            - listitem [ref=e70]:
+              - generic [ref=e71]:
+                - generic [ref=e72]:
+                  - img [ref=e74]
+                  - generic [ref=e76]: GP
+                - generic [ref=e78]: Gulfstream Park
+              - generic [ref=e79]:
+                - generic [ref=e81] [cursor=pointer]:
+                  - generic [ref=e82]: "15"
+                  - generic [ref=e83]: Fri
+                - generic [ref=e85] [cursor=pointer]:
+                  - generic [ref=e86]: "16"
+                  - generic [ref=e87]: Sat
+                - generic [ref=e89] [cursor=pointer]:
+                  - generic [ref=e90]: "17"
+                  - generic [ref=e91]: Sun
+        - generic [ref=e93]:
+          - link "North American Tracks" [ref=e95] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e96]:
+              - img [ref=e97]
+              - generic [ref=e99]: North American Tracks
+            - img [ref=e100]
+          - list [ref=e103]:
+            - listitem [ref=e104]:
+              - generic [ref=e105]:
+                - generic [ref=e106]:
+                  - img [ref=e108]
+                  - generic [ref=e110]: AJX
+                - generic [ref=e112]: Ajax Downs
+              - generic [ref=e115] [cursor=pointer]:
+                - generic [ref=e116]: "13"
+                - generic [ref=e117]: Wed
+            - listitem [ref=e118]:
+              - generic [ref=e119]:
+                - generic [ref=e120]:
+                  - img [ref=e122]
+                  - generic [ref=e124]: ASD
+                - generic [ref=e126]: Assiniboia Downs
+              - generic [ref=e127]:
+                - generic [ref=e129] [cursor=pointer]:
+                  - generic [ref=e130]: "12"
+                  - generic [ref=e131]: Tue
+                - generic [ref=e133] [cursor=pointer]:
+                  - generic [ref=e134]: "13"
+                  - generic [ref=e135]: Wed
+            - listitem [ref=e136]:
+              - generic [ref=e137]:
+                - generic [ref=e138]:
+                  - img [ref=e140]
+                  - generic [ref=e142]: BAQ
+                - generic [ref=e144]: Belmont at the Big A
+              - generic [ref=e145]:
+                - generic [ref=e147] [cursor=pointer]:
+                  - generic [ref=e148]: "14"
+                  - generic [ref=e149]: Thu
+                - generic [ref=e151] [cursor=pointer]:
+                  - generic [ref=e152]: "15"
+                  - generic [ref=e153]: Fri
+                - generic [ref=e155] [cursor=pointer]:
+                  - generic [ref=e156]: "16"
+                  - generic [ref=e157]: Sat
+            - listitem [ref=e158]:
+              - generic [ref=e159]:
+                - generic [ref=e160]:
+                  - img [ref=e162]
+                  - generic [ref=e164]: BTP
+                - generic [ref=e166]: Belterra Park
+              - generic [ref=e167]:
+                - generic [ref=e169] [cursor=pointer]:
+                  - generic [ref=e170]: "14"
+                  - generic [ref=e171]: Thu
+                - generic [ref=e173] [cursor=pointer]:
+                  - generic [ref=e174]: "15"
+                  - generic [ref=e175]: Fri
+                - generic [ref=e177] [cursor=pointer]:
+                  - generic [ref=e178]: "16"
+                  - generic [ref=e179]: Sat
+            - listitem [ref=e180]:
+              - generic [ref=e181]:
+                - generic [ref=e182]:
+                  - img [ref=e184]
+                  - generic [ref=e186]: CT
+                - generic [ref=e188]: Charles Town
+              - generic [ref=e191] [cursor=pointer]:
+                - generic [ref=e192]: "14"
+                - generic [ref=e193]: Thu
+            - listitem [ref=e194]:
+              - generic [ref=e195]:
+                - generic [ref=e196]:
+                  - img [ref=e198]
+                  - generic [ref=e200]: CD
+                - generic [ref=e202]: Churchill Downs
+              - generic [ref=e203]:
+                - generic [ref=e205] [cursor=pointer]:
+                  - generic [ref=e206]: "14"
+                  - generic [ref=e207]: Thu
+                - generic [ref=e209] [cursor=pointer]:
+                  - generic [ref=e210]: "15"
+                  - generic [ref=e211]: Fri
+                - generic [ref=e213] [cursor=pointer]:
+                  - generic [ref=e214]: "16"
+                  - generic [ref=e215]: Sat
+                - generic [ref=e217] [cursor=pointer]:
+                  - generic [ref=e218]: "17"
+                  - generic [ref=e219]: Sun
+            - listitem [ref=e220]:
+              - generic [ref=e221]:
+                - generic [ref=e222]:
+                  - img [ref=e224]
+                  - generic [ref=e226]: DEL
+                - generic [ref=e228]: Delaware Park
+              - generic [ref=e231] [cursor=pointer]:
+                - generic [ref=e232]: "13"
+                - generic [ref=e233]: Wed
+            - listitem [ref=e234]:
+              - generic [ref=e235]:
+                - generic [ref=e236]:
+                  - img [ref=e238]
+                  - generic [ref=e240]: DED
+                - generic [ref=e242]: Delta Downs
+              - generic [ref=e243]:
+                - generic [ref=e245] [cursor=pointer]:
+                  - generic [ref=e246]: "13"
+                  - generic [ref=e247]: Wed
+                - generic [ref=e249] [cursor=pointer]:
+                  - generic [ref=e250]: "14"
+                  - generic [ref=e251]: Thu
+                - generic [ref=e253] [cursor=pointer]:
+                  - generic [ref=e254]: "15"
+                  - generic [ref=e255]: Fri
+                - generic [ref=e257] [cursor=pointer]:
+                  - generic [ref=e258]: "16"
+                  - generic [ref=e259]: Sat
+            - listitem [ref=e260]:
+              - generic [ref=e261]:
+                - generic [ref=e262]:
+                  - img [ref=e264]
+                  - generic [ref=e266]: EMD
+                - generic [ref=e268]: Emerald Downs
+              - generic [ref=e271] [cursor=pointer]:
+                - generic [ref=e272]: "16"
+                - generic [ref=e273]: Sat
+            - listitem [ref=e274]:
+              - generic [ref=e275]:
+                - generic [ref=e276]:
+                  - img [ref=e278]
+                  - generic [ref=e280]: EVD
+                - generic [ref=e282]: Evangeline Downs
+              - generic [ref=e283]:
+                - generic [ref=e285] [cursor=pointer]:
+                  - generic [ref=e286]: "14"
+                  - generic [ref=e287]: Thu
+                - generic [ref=e289] [cursor=pointer]:
+                  - generic [ref=e290]: "15"
+                  - generic [ref=e291]: Fri
+                - generic [ref=e293] [cursor=pointer]:
+                  - generic [ref=e294]: "16"
+                  - generic [ref=e295]: Sat
+            - listitem [ref=e296]:
+              - generic [ref=e297]:
+                - generic [ref=e298]:
+                  - img [ref=e300]
+                  - generic [ref=e302]: FP
+                - generic [ref=e304]: Fairmount Park
+              - generic [ref=e305]:
+                - generic [ref=e307] [cursor=pointer]:
+                  - generic [ref=e308]: "12"
+                  - generic [ref=e309]: Tue
+                - generic [ref=e311] [cursor=pointer]:
+                  - generic [ref=e312]: "16"
+                  - generic [ref=e313]: Sat
+            - listitem [ref=e314]:
+              - generic [ref=e315]:
+                - generic [ref=e316]:
+                  - img [ref=e318]
+                  - generic [ref=e320]: FL
+                - generic [ref=e322]: Finger Lakes
+              - generic [ref=e325] [cursor=pointer]:
+                - generic [ref=e326]: "12"
+                - generic [ref=e327]: Tue
+            - listitem [ref=e328]:
+              - generic [ref=e329]:
+                - generic [ref=e330]:
+                  - img [ref=e332]
+                  - generic [ref=e334]: HAW
+                - generic [ref=e336]: Hawthorne
+              - generic [ref=e339] [cursor=pointer]:
+                - generic [ref=e340]: "14"
+                - generic [ref=e341]: Thu
+            - listitem [ref=e342]:
+              - generic [ref=e343]:
+                - generic [ref=e344]:
+                  - img [ref=e346]
+                  - generic [ref=e348]: IND
+                - generic [ref=e350]: Horseshoe Indianapolis
+              - generic [ref=e351]:
+                - generic [ref=e353] [cursor=pointer]:
+                  - generic [ref=e354]: "12"
+                  - generic [ref=e355]: Tue
+                - generic [ref=e357] [cursor=pointer]:
+                  - generic [ref=e358]: "13"
+                  - generic [ref=e359]: Wed
+                - generic [ref=e361] [cursor=pointer]:
+                  - generic [ref=e362]: "14"
+                  - generic [ref=e363]: Thu
+            - listitem [ref=e364]:
+              - generic [ref=e365]:
+                - generic [ref=e366]:
+                  - img [ref=e368]
+                  - generic [ref=e370]: LRL
+                - generic [ref=e372]: Laurel Park
+              - generic [ref=e373]:
+                - generic [ref=e375] [cursor=pointer]:
+                  - generic [ref=e376]: "14"
+                  - generic [ref=e377]: Thu
+                - generic [ref=e379] [cursor=pointer]:
+                  - generic [ref=e380]: "15"
+                  - generic [ref=e381]: Fri
+            - listitem [ref=e382]:
+              - generic [ref=e383]:
+                - generic [ref=e384]:
+                  - img [ref=e386]
+                  - generic [ref=e388]: LS
+                - generic [ref=e390]: Lone Star Park
+              - generic [ref=e391]:
+                - generic [ref=e393] [cursor=pointer]:
+                  - generic [ref=e394]: "15"
+                  - generic [ref=e395]: Fri
+                - generic [ref=e397] [cursor=pointer]:
+                  - generic [ref=e398]: "16"
+                  - generic [ref=e399]: Sat
+                - generic [ref=e401] [cursor=pointer]:
+                  - generic [ref=e402]: "17"
+                  - generic [ref=e403]: Sun
+            - listitem [ref=e404]:
+              - generic [ref=e405]:
+                - generic [ref=e406]:
+                  - img [ref=e408]
+                  - generic [ref=e410]: LAD
+                - generic [ref=e412]: Louisiana Downs
+              - generic [ref=e413]:
+                - generic [ref=e415] [cursor=pointer]:
+                  - generic [ref=e416]: "12"
+                  - generic [ref=e417]: Tue
+                - generic [ref=e419] [cursor=pointer]:
+                  - generic [ref=e420]: "16"
+                  - generic [ref=e421]: Sat
+            - listitem [ref=e422]:
+              - generic [ref=e423]:
+                - generic [ref=e424]:
+                  - img [ref=e426]
+                  - generic [ref=e428]: MNR
+                - generic [ref=e430]: Mountaineer Park
+              - generic [ref=e431]:
+                - generic [ref=e433] [cursor=pointer]:
+                  - generic [ref=e434]: "12"
+                  - generic [ref=e435]: Tue
+                - generic [ref=e437] [cursor=pointer]:
+                  - generic [ref=e438]: "17"
+                  - generic [ref=e439]: Sun
+            - listitem [ref=e440]:
+              - generic [ref=e441]:
+                - generic [ref=e442]:
+                  - img [ref=e444]
+                  - generic [ref=e446]: PRX
+                - generic [ref=e448]: Parx Racing
+              - generic [ref=e451] [cursor=pointer]:
+                - generic [ref=e452]: "12"
+                - generic [ref=e453]: Tue
+            - listitem [ref=e454]:
+              - generic [ref=e455]:
+                - generic [ref=e456]:
+                  - img [ref=e458]
+                  - generic [ref=e460]: PEN
+                - generic [ref=e462]: Penn National
+              - generic [ref=e463]:
+                - generic [ref=e465] [cursor=pointer]:
+                  - generic [ref=e466]: "14"
+                  - generic [ref=e467]: Thu
+                - generic [ref=e469] [cursor=pointer]:
+                  - generic [ref=e470]: "15"
+                  - generic [ref=e471]: Fri
+            - listitem [ref=e472]:
+              - generic [ref=e473]:
+                - generic [ref=e474]:
+                  - img [ref=e476]
+                  - generic [ref=e478]: PRM
+                - generic [ref=e480]: Prairie Meadows
+              - generic [ref=e481]:
+                - generic [ref=e483] [cursor=pointer]:
+                  - generic [ref=e484]: "15"
+                  - generic [ref=e485]: Fri
+                - generic [ref=e487] [cursor=pointer]:
+                  - generic [ref=e488]: "16"
+                  - generic [ref=e489]: Sat
+                - generic [ref=e491] [cursor=pointer]:
+                  - generic [ref=e492]: "17"
+                  - generic [ref=e493]: Sun
+            - listitem [ref=e494]:
+              - generic [ref=e495]:
+                - generic [ref=e496]:
+                  - img [ref=e498]
+                  - generic [ref=e500]: RP
+                - generic [ref=e502]: Remington Park
+              - generic [ref=e503]:
+                - generic [ref=e505] [cursor=pointer]:
+                  - generic [ref=e506]: "14"
+                  - generic [ref=e507]: Thu
+                - generic [ref=e509] [cursor=pointer]:
+                  - generic [ref=e510]: "15"
+                  - generic [ref=e511]: Fri
+                - generic [ref=e513] [cursor=pointer]:
+                  - generic [ref=e514]: "16"
+                  - generic [ref=e515]: Sat
+                - generic [ref=e517] [cursor=pointer]:
+                  - generic [ref=e518]: "17"
+                  - generic [ref=e519]: Sun
+            - listitem [ref=e520]:
+              - generic [ref=e521]:
+                - generic [ref=e522]:
+                  - img [ref=e524]
+                  - generic [ref=e526]: HOU
+                - generic [ref=e528]: Sam Houston
+              - generic [ref=e529]:
+                - generic [ref=e531] [cursor=pointer]:
+                  - generic [ref=e532]: "14"
+                  - generic [ref=e533]: Thu
+                - generic [ref=e535] [cursor=pointer]:
+                  - generic [ref=e536]: "15"
+                  - generic [ref=e537]: Fri
+                - generic [ref=e539] [cursor=pointer]:
+                  - generic [ref=e540]: "16"
+                  - generic [ref=e541]: Sat
+            - listitem [ref=e542]:
+              - generic [ref=e543]:
+                - generic [ref=e544]:
+                  - img [ref=e546]
+                  - generic [ref=e548]: SA
+                - generic [ref=e550]: Santa Anita
+              - generic [ref=e553] [cursor=pointer]:
+                - generic [ref=e554]: "15"
+                - generic [ref=e555]: Fri
+            - listitem [ref=e556]:
+              - generic [ref=e557]:
+                - generic [ref=e558]:
+                  - img [ref=e560]
+                  - generic [ref=e562]: SRP
+                - generic [ref=e564]: SunRay Park
+              - generic [ref=e565]:
+                - generic [ref=e567] [cursor=pointer]:
+                  - generic [ref=e568]: "15"
+                  - generic [ref=e569]: Fri
+                - generic [ref=e571] [cursor=pointer]:
+                  - generic [ref=e572]: "16"
+                  - generic [ref=e573]: Sat
+                - generic [ref=e575] [cursor=pointer]:
+                  - generic [ref=e576]: "17"
+                  - generic [ref=e577]: Sun
+            - listitem [ref=e578]:
+              - generic [ref=e579]:
+                - generic [ref=e580]:
+                  - img [ref=e582]
+                  - generic [ref=e584]: TDN
+                - generic [ref=e586]: Thistledown
+              - generic [ref=e587]:
+                - generic [ref=e589] [cursor=pointer]:
+                  - generic [ref=e590]: "12"
+                  - generic [ref=e591]: Tue
+                - generic [ref=e593] [cursor=pointer]:
+                  - generic [ref=e594]: "13"
+                  - generic [ref=e595]: Wed
+                - generic [ref=e597] [cursor=pointer]:
+                  - generic [ref=e598]: "16"
+                  - generic [ref=e599]: Sat
+    - main [ref=e600]:
+      - generic [ref=e604]:
+        - heading "About DRF Info section" [level=2] [ref=e605]
+        - generic [ref=e606]:
+          - heading "About DRF/Sports Information Group" [level=2] [ref=e607]
+          - paragraph [ref=e608]: Daily Racing Form is known for being America’s Turf Authority since 1894 and provides news and data to horse racing enthusiasts throughout North America. It is the only newspaper in the United States dedicated solely to the coverage of a single sport, with its companion website, www.DRF.com, being the most heavily trafficked horse racing destination online.
+          - paragraph [ref=e609]: Differing from many sports betting companies, Daily Racing Form strives to deliver statistics and content to give its players an edge against other bettors in the market, such as with its interactive past performances, proprietary handicapping tools, and access to DRF Bets™, one of America’s fastest growing online and mobile wagering platform. The company continues to invest in new ways to deliver information and analysis tools and, because of these, are the chosen data provider for many professional bettors.
+          - paragraph [ref=e610]: Daily Racing Form and Sports Information Group LLC are part of Affinity Interactive, an omni-channel gaming industry leader with an expanded suite of casino and online gaming offerings. Combining leading regional casinos in Nevada, Missouri, and Iowa with advanced technology, digital, and media platforms, and an online betting presence,Affinity Interactive has nearly 1 million combined customers and is positioned to capitalize on the continued momentum in sports betting and iGaming globally.
+          - paragraph [ref=e611]:
+            - emphasis [ref=e612]: Affinity Interactive companies include Daily Racing Form, DRF Bets™
+            - emphasis [ref=e613]: ", one of America’s fastest-growing online and mobile-wagering platforms, and DRF Sports, which operates a brand-new sportsbook in Iowa and provides fans with exclusive up-to-date sports betting stats, insights, and analysis on all major U.S. sports and leagues. The DRF Bets sportsbook in Iowa offers bets on all approved major U.S. and international sports."
+          - list [ref=e614]:
+            - listitem [ref=e615]:
+              - paragraph [ref=e616]: ndustry leader with an expanded suite of casino and online gaming offerings. Combining leading regional casinos in Nevada, Missouri, and Iowa with advanced technology, digital, and media platforms, and an online betting
+            - listitem [ref=e617]:
+              - paragraph [ref=e618]: ndustry leader with an expanded suite of casino and online gaming offerings. Combining leading regional casinos in Nevada, Missouri, and Iowa with advanced technology, digital, and media platforms, and an online betting
+            - listitem [ref=e619]:
+              - paragraph [ref=e620]: ndustry leader with an expanded suite of casino and online gaming offerings. Combining leading regional casinos in Nevada, Missouri, and Iowa with advanced technology, digital, and media platforms, and an online betting
+          - paragraph [ref=e621]:
+            - text: In addition to being a data and news provider, Daily Racing Form has dedicated products for DRF Harness, DRF
+            - strong [ref=e622]: Breeding, and DRF En Espanol
+            - text: ", as well as DRF Cash Grab, a sports prediction game where users can win cash prizes."
+          - paragraph [ref=e623]:
+            - text: For more information, please visit
+            - link "www.affinityinteractive.com" [ref=e624] [cursor=pointer]:
+              - /url: https://www.affinityinteractive.com/
+            - text: ","
+            - link "www.DRF.com" [ref=e625] [cursor=pointer]:
+              - /url: https://www.drf.com/
+            - text: ","
+            - link "bets.DRF.com" [ref=e626] [cursor=pointer]:
+              - /url: https://bets.drf.com/
+            - text: ","
+            - link "www.DRF.com/sports" [ref=e627] [cursor=pointer]:
+              - /url: https://www.drf.com/sports
+            - text: ","
+            - text: and
+            - link "ia.drf.com" [ref=e628] [cursor=pointer]:
+              - /url: https://ia.drf.com/
+            - text: . Mobile apps are available in the
+            - link "Apple App Store" [ref=e629] [cursor=pointer]:
+              - /url: https://itunes.apple.com/us/app/daily-racing-form/id915817054
+            - text: and
+            - link "Google Play Store" [ref=e630] [cursor=pointer]:
+              - /url: https://drfandroid.onelink.me/lbQk/drfhpandroid
+            - text: .
+      - generic [ref=e632]:
+        - generic [ref=e633]:
+          - generic [ref=e634]:
+            - generic [ref=e635]:
+              - heading "Stay Updated" [level=5] [ref=e636]
+              - paragraph [ref=e637]: Get the latest racing news, expert picks, and exclusive analysis delivered to your inbox.
+            - link "Sign Up for Newsletter" [ref=e638] [cursor=pointer]:
+              - /url: https://membercenter.drf.com/email-preferences-center
+              - img [ref=e639]
+              - generic [ref=e641]: Sign Up for Newsletter
+          - generic [ref=e643]:
+            - generic [ref=e644]:
+              - paragraph [ref=e645]: Interested in News?
+              - link "Google News" [ref=e646] [cursor=pointer]:
+                - /url: https://www.google.com/
+                - img "Google News" [ref=e647]
+            - generic [ref=e648]:
+              - paragraph [ref=e649]: Download DRF app on your smartphone.
+              - generic [ref=e650]:
+                - link "Download app" [ref=e651] [cursor=pointer]:
+                  - /url: https://www.apple.com/
+                  - img "Download app" [ref=e652]
+                - link "Download app" [ref=e653] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps?hl=en_GB
+                  - img "Download app" [ref=e654]
+        - generic [ref=e657]:
+          - generic [ref=e658]:
+            - heading "Events" [level=3] [ref=e659]
+            - list [ref=e660]:
+              - listitem [ref=e661]:
+                - link "Breeders’ Cup" [ref=e662] [cursor=pointer]:
+                  - /url: https://dev.drf.com/breeders-cup
+              - listitem [ref=e663]:
+                - link "Hong Kong" [ref=e664] [cursor=pointer]:
+                  - /url: https://dev.drf.com/horse-racing-tracks/hong-kong-racing
+              - listitem [ref=e665]:
+                - link "Site-config-test" [ref=e666] [cursor=pointer]:
+                  - /url: https://dev.drf.com/updated
+          - generic [ref=e667]:
+            - heading "news" [level=3] [ref=e668]
+            - list [ref=e669]:
+              - listitem [ref=e670]:
+                - link "Racing of the Day" [ref=e671] [cursor=pointer]:
+                  - /url: https://www.drf.com/race-of-the-day
+              - listitem [ref=e672]:
+                - link "Track" [ref=e673] [cursor=pointer]:
+                  - /url: /news/racing-caucus-holds-first-meeting
+              - listitem [ref=e674]:
+                - link "Top Headlines" [ref=e675] [cursor=pointer]:
+                  - /url: /news/racing-caucus-holds-first-meeting
+              - listitem [ref=e676]:
+                - link "Race Previews" [ref=e677] [cursor=pointer]:
+                  - /url: /news/racing-caucus-holds-first-meeting
+          - generic [ref=e678]:
+            - heading "tracks" [level=3] [ref=e679]
+            - list [ref=e680]:
+              - listitem [ref=e681]:
+                - link "Belmont at the Big A" [ref=e682] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e683]:
+                - link "Churchill Downs" [ref=e684] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e685]:
+                - link "Gulfstream Park" [ref=e686] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e687]:
+                - link "Laurel Park" [ref=e688] [cursor=pointer]:
+                  - /url: https://www.drf.com/horse-racing-tracks/laurel-park
+              - listitem [ref=e689]:
+                - link "Woodbine" [ref=e690] [cursor=pointer]:
+                  - /url: /about
+          - generic [ref=e691]:
+            - heading "handicapping & PPs" [level=3] [ref=e692]
+            - list [ref=e693]:
+              - listitem [ref=e694]:
+                - link "DRF Classic PPs" [ref=e695] [cursor=pointer]:
+                  - /url: https://www.drf.com/classic-pp
+              - listitem [ref=e696]:
+                - link "Formulator PPs" [ref=e697] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e698]:
+                - link "TimeformUS PPs" [ref=e699] [cursor=pointer]:
+                  - /url: /news/racing-caucus-holds-first-meeting
+              - listitem [ref=e700]:
+                - link "Daily Racing Program" [ref=e701] [cursor=pointer]:
+                  - /url: /news/racing-caucus-holds-first-meeting
+              - listitem [ref=e702]:
+                - link "DRF Picks" [ref=e703] [cursor=pointer]:
+                  - /url: /news/racing-caucus-holds-first-meeting
+          - generic [ref=e705]:
+            - link "Purchase PPs" [ref=e706] [cursor=pointer]:
+              - /url: https://shop.drf.com/drf-formulator-pps
+            - link "Drf en espanol (site-config-test)" [ref=e707] [cursor=pointer]:
+              - /url: https://drfenespanol.com/
+            - link "preference center" [ref=e708] [cursor=pointer]:
+              - /url: https://membercenterdev.drf.com
+        - generic [ref=e709]:
+          - paragraph [ref=e710]:
+            - generic [ref=e711]: © 2026 Daily Racing Form.
+            - generic [ref=e712]: All rights reserved.
+          - generic [ref=e714]:
+            - generic [ref=e715]:
+              - link "Careers" [ref=e717] [cursor=pointer]:
+                - /url: https://www.drf.com/
+              - link "Help" [ref=e719] [cursor=pointer]:
+                - /url: https://help.drf.com/hc/en-us
+              - link "Terms" [ref=e721] [cursor=pointer]:
+                - /url: https://www.google.com/
+              - link "Privacy" [ref=e723] [cursor=pointer]:
+                - /url: https://www.google.com/
+            - generic [ref=e724]:
+              - link "Social media link" [ref=e725] [cursor=pointer]:
+                - /url: https://www.facebook.com/Dailyracingform/
+                - img [ref=e726]
+              - link "Social media link" [ref=e728] [cursor=pointer]:
+                - /url: https://www.instagram.com/DRF
+                - img [ref=e729]
+              - link "Social media link" [ref=e732] [cursor=pointer]:
+                - /url: https://www.x.com/DRF
+                - img [ref=e733]
+              - link "Social media link" [ref=e736] [cursor=pointer]:
+                - /url: /news/article-generated-with-plugin
+                - img [ref=e737]
+  - alert [ref=e740]
+  - iframe
+```

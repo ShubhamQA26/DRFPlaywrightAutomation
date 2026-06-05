@@ -1,0 +1,23 @@
+{
+  "name": "drfplaywrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "allTestExecute" : "npx playwright test",
+    "loginPageTest": "npx playwright test tests/LoginPage.spec.js --project=chrome",
+    "trackPageChromeTest": "npx playwright test tests/TrackPage.spec.js --project=chrome",
+    "trackPageFirefoxTest": "npx playwright test tests/TrackPage.spec.js --project=firefox",
+    "homePageTest" : "npx playwright test tests/HomePage.spec.js --project=chrome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.3",
+    "allure-playwright": "^3.8.0",
+    "exceljs": "^4.4.0"
+  }
+}

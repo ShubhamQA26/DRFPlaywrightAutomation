@@ -1,0 +1,4 @@
+Track News Grid Section Header Text: Tracks News
+Track News Grid Dropdown selected option URL: https://sbtest.drf.com/horse-racing-tracks/gulfstream-park
+Selected news grid track link URL: https://sbtest.drf.com/horse-racing-tracks/woodbine
+Selected news grid article URL: https://sbtest.drf.com/news/eponas-hope-another-likely-favorite-winner-in-goldwood

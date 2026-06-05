@@ -1,0 +1,4 @@
+DRF Recommends Header Text: DRF Recommends
+View All Offers Link Text: View all Offers
+View All Offers Link URL: https://newbie.drf.com/
+First DRF Recommends Card URL: https://sbtest.drf.com/horse-racing-tracks/hong-kong-racing
